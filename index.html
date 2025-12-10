@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse PvZ: Zombie Assault</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <!-- Config -->
+    <script src="config/game.config.js"></script>
+    <script src="config/units.config.js"></script>
+    <script src="config/levels.config.js"></script>
+
+    <!-- Utils -->
+    <script src="src/utils/helpers.js"></script>
+
+    <!-- Systems -->
+    <script src="src/systems/ResourceManager.js"></script>
+    <script src="src/systems/AIController.js"></script>
+    <script src="src/systems/UIManager.js"></script>
+
+    <!-- Entities -->
+    <script src="src/entities/Projectile.js"></script>
+    <script src="src/entities/BloodDrop.js"></script>
+    <script src="src/entities/Plant.js"></script>
+    <script src="src/entities/Zombie.js"></script>
+
+    <!-- Scenes -->
+    <script src="src/scenes/MenuScene.js"></script>
+    <script src="src/scenes/GameScene.js"></script>
+    <script src="src/scenes/GameOverScene.js"></script>
+
+    <!-- Main -->
+    <script src="src/game.js"></script>
+</body>
+</html>
